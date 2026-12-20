@@ -835,8 +835,8 @@ ${this.wrapWithColor("B.E. in Computer Science & Business Systems", "#98fb98")}`
 <span style="color: #66d9ef; font-weight: bold;">1. Electrohack 3.0 National Level Hackathon</span>
 ${this.wrapWithColor("Date:", "#ffa07a")} March 14, 2026
 ${this.wrapWithColor("Venue:", "#ffa07a")} K.S. Institute of Technology (KSIT), Bengaluru
-${this.wrapWithColor("Project:", "#98fb98")} Student Stock Market Analysis
-${this.wrapWithColor("Repo:", "#87cefa")} https://github.com/toxicbishop/Student-Stock-Market-Analysis
+${this.wrapWithColor("Project:", "#98fb98")} Trade Lab
+${this.wrapWithColor("Repo:", "#87cefa")} https://github.com/toxicbishop/TradeLab
 ${this.wrapWithColor("About:", "#ffffff")} Real-time virtual stock market simulator & analysis platform built with Next.js, Prisma, Firebase, and Gemini AI.
 ${this.wrapWithColor("Team:", "#ffffff")} Mithil (@mit0506) & Supreeth (@supr1795)
 
@@ -1169,13 +1169,13 @@ ${this.wrapWithColor("⚡ Repo:", "#ff8c00")} ${this.wrapWithColor(
         repo: "https://github.com/Mohammed0572/bengaluru-cost-explorer",
       },
       {
-        title: "Student Stock Market Analysis",
+        title: "Trade Lab",
         description:
           "A real-time virtual stock market simulator and analysis platform for students, built with Next.js, Prisma, Firebase, and Gemini AI. Developed at Electrohack 3.0 National Level Hackathon at K.S. Institute of Technology (March 14, 2026).",
         image: "",
         technologies: ["Next.js", "Prisma", "Firebase", "Gemini AI", "TypeScript"],
         demo: "",
-        repo: "https://github.com/toxicbishop/Student-Stock-Market-Analysis",
+        repo: "https://github.com/toxicbishop/TradeLab",
       },
       {
         title: "Neotic",
@@ -1261,7 +1261,7 @@ ${this.wrapWithColor("⚡ Repo:", "#ff8c00")} ${this.wrapWithColor(
           "hackathons.md": {
             type: "file",
             content:
-              "# Hackathons & Competitions\n\n1. Electrohack 3.0 (March 14, 2026, KSIT)\n   - Project: Student Stock Market Analysis\n\n2. HIRE-4-THON (March 26–27, 2026, KSSEM)\n   - Project: Neotic\n\n3. ISRO Bharatiya Antariksh Hackathon (2026)\n   - Venue: National Remote Sensing Centre (NRSC), Hyderabad, Telangana\n   - Organization: Indian Space Research Organisation (ISRO)",
+              "# Hackathons & Competitions\n\n1. Electrohack 3.0 (March 14, 2026, KSIT)\n   - Project: Trade Lab\n\n2. HIRE-4-THON (March 26–27, 2026, KSSEM)\n   - Project: Neotic\n\n3. ISRO Bharatiya Antariksh Hackathon (2026)\n   - Venue: National Remote Sensing Centre (NRSC), Hyderabad, Telangana\n   - Organization: Indian Space Research Organisation (ISRO)",
           },
           projects: {
             type: "directory",
@@ -1291,10 +1291,10 @@ ${this.wrapWithColor("⚡ Repo:", "#ff8c00")} ${this.wrapWithColor(
                 content:
                   "# Cost of Living in Bengaluru\nData-driven cost analyzer for Bengaluru.\nRepo: https://github.com/Mohammed0572/bengaluru-cost-explorer\nDemo: https://mohammed0572.github.io/bengaluru-cost-explorer/",
               },
-              "stock-market-analysis.md": {
+              "trade-lab.md": {
                 type: "file",
                 content:
-                  "# Student Stock Market Analysis\nVirtual stock market simulator built with Next.js, Prisma, Firebase, Gemini AI.\nRepo: https://github.com/toxicbishop/Student-Stock-Market-Analysis",
+                  "# Trade Lab\nVirtual stock market simulator built with Next.js, Prisma, Firebase, Gemini AI.\nRepo: https://github.com/toxicbishop/TradeLab",
               },
               "neotic.md": {
                 type: "file",
