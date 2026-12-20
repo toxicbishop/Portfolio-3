@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dsa-study-hub.vercel.app/sitemap.xml
+Sitemap: https://toxicbishop.github.io/Portfolio-3/sitemap.xml
