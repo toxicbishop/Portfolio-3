@@ -1165,7 +1165,7 @@ ${this.wrapWithColor("⚡ Repo:", "#ff8c00")} ${this.wrapWithColor(
           "A data-driven web app exploring Bengaluru's cost of living trends. Features a React dashboard and Express API to analyze crowdsourced and local data, with neighborhood filters and lifestyle calculators.",
         image: "",
         technologies: ["React", "Express", "Data Analysis"],
-        demo: "https://costinbengaluru.netlify.app",
+        demo: "https://mohammed0572.github.io/bengaluru-cost-explorer/",
         repo: "https://github.com/Mohammed0572/bengaluru-cost-explorer",
       },
       {
@@ -1289,7 +1289,7 @@ ${this.wrapWithColor("⚡ Repo:", "#ff8c00")} ${this.wrapWithColor(
               "cost-of-living-bengaluru.md": {
                 type: "file",
                 content:
-                  "# Cost of Living in Bengaluru\nData-driven cost analyzer for Bengaluru.\nRepo: https://github.com/Mohammed0572/bengaluru-cost-explorer\nDemo: https://costinbengaluru.netlify.app",
+                  "# Cost of Living in Bengaluru\nData-driven cost analyzer for Bengaluru.\nRepo: https://github.com/Mohammed0572/bengaluru-cost-explorer\nDemo: https://mohammed0572.github.io/bengaluru-cost-explorer/",
               },
               "stock-market-analysis.md": {
                 type: "file",
