@@ -2,22 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://toxicbishop.github.io/Portfolio-3/</loc>
+    <loc>https://pranavarun.me/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://toxicbishop.github.io/Portfolio-3/image/og-portfolio.png</image:loc>
+      <image:loc>https://pranavarun.me/image/og-portfolio.png</image:loc>
       <image:title>Pranav Arun — Full-Stack &amp; Cloud Developer Portfolio</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://toxicbishop.github.io/Portfolio-3/terminal.html</loc>
+    <loc>https://pranavarun.me/terminal.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://toxicbishop.github.io/Portfolio-3/image/og-terminal.png</image:loc>
+      <image:loc>https://pranavarun.me/image/og-terminal.png</image:loc>
       <image:title>Pranav Arun — Interactive Terminal Resume</image:title>
     </image:image>
   </url>

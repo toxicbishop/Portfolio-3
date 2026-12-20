@@ -4,7 +4,7 @@ A neo-brutalist personal portfolio built with vanilla HTML, CSS, and JavaScript.
 
 This is a personal fun project, not a production template. The code prioritizes creativity and experimentation over best practices. It's a playground for trying out ideas, animations, and interactions - not a reference architecture.
 
-**Live Site:** [toxicbishop.github.io/Portfolio-3](https://toxicbishop.github.io/Portfolio-3/) | **Terminal Mode:** [terminal.html](https://toxicbishop.github.io/Portfolio-3/terminal.html)
+**Live Site:** [pranavarun.me](https://pranavarun.me/) | **Terminal Mode:** [terminal.html](https://pranavarun.me/terminal.html)
 
 ## What is Neo-Brutalism?
 
@@ -80,6 +80,7 @@ Features:
 ├── styles.css          # Styles for terminal.html
 ├── script.js           # Terminal logic & commands
 ├── favicon.svg         # Site favicon
+├── CNAME               # Custom domain (pranavarun.me)
 ├── 404.html            # Custom neo-brutalist 404 page
 ├── image/              # Assets (avatar, icons, pirate)
 ├── .github/workflows/  # GitHub Pages deployment workflow
