@@ -1171,14 +1171,14 @@ ${this.wrapWithColor("⚡ Repo:", "#ff8c00")} ${this.wrapWithColor(
         image: "",
         technologies: ["Ethereum", "Blockchain", "Biometrics"],
         demo: "",
-        repo: "https://github.com/Mohammed0572/VotingSystem",
+        repo: "https://github.com/Mohammed0572/Multimodel-Voting-System",
       },
       {
         title: "Cost of living in Bengaluru",
         description:
-          "A data-driven web app exploring Bengaluru's cost of living trends. Features a React dashboard and Express API to analyze crowdsourced and local data, with neighborhood filters and lifestyle calculators.",
+          "A data-driven web app exploring Bengaluru's cost of living trends. Features a React dashboard and Node.js API to analyze crowdsourced and local data, with neighborhood filters and lifestyle calculators.",
         image: "",
-        technologies: ["React", "Express", "Data Analysis"],
+        technologies: ["React", "Node.js", "Data Analysis"],
         demo: "https://mohammed0572.github.io/bengaluru-cost-explorer/",
         repo: "https://github.com/Mohammed0572/bengaluru-cost-explorer",
       },
@@ -1330,7 +1330,7 @@ ${this.wrapWithColor("⚡ Repo:", "#ff8c00")} ${this.wrapWithColor(
               "voting-system.md": {
                 type: "file",
                 content:
-                  "# Multimodal Blockchain Based Voting System\nDecentralized election platform with biometric recognition.\nRepo: https://github.com/Mohammed0572/VotingSystem",
+                  "# Multimodal Blockchain Based Voting System\nDecentralized election platform with biometric recognition.\nRepo: https://github.com/Mohammed0572/Multimodel-Voting-System",
               },
               "cost-of-living-bengaluru.md": {
                 type: "file",
