@@ -861,7 +861,11 @@ ${this.wrapWithColor("Team Neotic:", "#ffffff")} Aryan (@memer0) & G Pavan Kumar
 
 <span style="color: #66d9ef; font-weight: bold;">3. ISRO Bharatiya Antariksh Hackathon 2026</span>
 ${this.wrapWithColor("Year:", "#ffa07a")} 2026
-${this.wrapWithColor("Organization:", "#ffa07a")} Indian Space Research Organisation (ISRO)`;
+${this.wrapWithColor("Venue:", "#ffa07a")} National Remote Sensing Centre (NRSC), Hyderabad, Telangana
+${this.wrapWithColor("Organization:", "#ffa07a")} Indian Space Research Organisation (ISRO)
+${this.wrapWithColor("Project:", "#98fb98")} VayuDrishti
+${this.wrapWithColor("Repo:", "#87cefa")} https://github.com/toxicbishop/VayuDrishti
+${this.wrapWithColor("About:", "#ffffff")} Satellite-derived Surface AQI estimation & TROPOMI HCHO hotspot detection/attribution over India using INSAT-3D, Sentinel-5P, ERA5 & ML.`;
 
     const hackathonsDiv = document.createElement("div");
     hackathonsDiv.innerHTML = hackathons;
@@ -1303,7 +1307,7 @@ ${this.wrapWithColor("⚡ Repo:", "#ff8c00")} ${this.wrapWithColor(
           "hackathons.md": {
             type: "file",
             content:
-              "# Hackathons & Competitions\n\n1. Electrohack 3.0 (March 14, 2026, KSIT)\n   - Project: Trade Lab\n\n2. HIRE-4-THON (March 26–27, 2026, KSSEM)\n   - Project: Neotic\n\n3. ISRO Bharatiya Antariksh Hackathon (2026)\n   - Venue: National Remote Sensing Centre (NRSC), Hyderabad, Telangana\n   - Organization: Indian Space Research Organisation (ISRO)",
+              "# Hackathons & Competitions\n\n1. Electrohack 3.0 (March 14, 2026, KSIT)\n   - Project: Trade Lab\n\n2. HIRE-4-THON (March 26–27, 2026, KSSEM)\n   - Project: Neotic\n\n3. ISRO Bharatiya Antariksh Hackathon (2026)\n   - Venue: National Remote Sensing Centre (NRSC), Hyderabad, Telangana\n   - Organization: Indian Space Research Organisation (ISRO)\n   - Project: VayuDrishti (https://github.com/toxicbishop/VayuDrishti)",
           },
           projects: {
             type: "directory",
