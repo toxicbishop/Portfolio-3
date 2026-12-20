@@ -117,7 +117,7 @@
           "name": "K. S. School of Engineering & Management"
         },
         "knowsAbout": [
-          "Studing",
+          "Studying",
           "Full-Stack Development",
           "Cloud Computing",
           "Distributed Systems",
@@ -1083,8 +1083,15 @@
 
         <section class="section" id="projects">
           <h2 class="section-title">PROJECTS</h2>
+          <div class="project-filters" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="full-stack">Full-Stack</button>
+            <button type="button" class="filter-btn" data-filter="ai-ml">AI / ML</button>
+            <button type="button" class="filter-btn" data-filter="systems">Systems</button>
+            <button type="button" class="filter-btn" data-filter="mobile">Mobile</button>
+          </div>
           <div class="projects-grid">
-            <div class="project-card">
+            <div class="project-card" data-category="full-stack">
               <div class="project-header">
                 <h3 class="project-title">DSA Study Hub</h3>
                 <div class="project-links">
@@ -1107,7 +1114,7 @@
               </div>
             </div>
 
-            <div class="project-card">
+            <div class="project-card" data-category="ai-ml">
               <div class="project-header">
                 <h3 class="project-title">nanoGPT</h3>
                 <div class="project-links">
@@ -1124,7 +1131,7 @@
               </div>
             </div>
 
-            <div class="project-card">
+            <div class="project-card" data-category="mobile">
               <div class="project-header">
                 <h3 class="project-title">Vital Health App</h3>
                 <div class="project-links">
@@ -1141,7 +1148,7 @@
               </div>
             </div>
 
-            <div class="project-card">
+            <div class="project-card" data-category="full-stack systems">
               <div class="project-header">
                 <h3 class="project-title">Multimodal Blockchain Based Voting System</h3>
                 <div class="project-links">
@@ -1164,7 +1171,7 @@
               </div>
             </div>
 
-            <div class="project-card">
+            <div class="project-card" data-category="full-stack">
               <div class="project-header">
                 <h3 class="project-title">Cost of living in Bengaluru</h3>
                 <div class="project-links">
@@ -1190,7 +1197,7 @@
               </div>
             </div>
 
-            <div class="project-card">
+            <div class="project-card" data-category="full-stack ai-ml">
               <div class="project-header">
                 <h3 class="project-title">Trade Lab</h3>
                 <div class="project-links">
@@ -1214,7 +1221,7 @@
               </div>
             </div>
 
-            <div class="project-card">
+            <div class="project-card" data-category="ai-ml full-stack">
               <div class="project-header">
                 <h3 class="project-title">Neotic</h3>
                 <div class="project-links">
@@ -1238,7 +1245,7 @@
               </div>
             </div>
 
-            <div class="project-card">
+            <div class="project-card" data-category="systems">
               <div class="project-header">
                 <h3 class="project-title">Student Marks Management</h3>
                 <div class="project-links">
@@ -1257,7 +1264,7 @@
               </div>
             </div>
 
-            <div class="project-card">
+            <div class="project-card" data-category="systems">
               <div class="project-header">
                 <h3 class="project-title">Crypt-Vault</h3>
                 <div class="project-links">
@@ -1277,6 +1284,81 @@
                 <a href="https://github.com/Mohammed0572" target="_blank" class="collab-link">Syed</a>
                 <a href="https://github.com/Rohithgaloth" target="_blank" class="collab-link">Rohith</a>
                 <a href="https://github.com/supr1795" target="_blank" class="collab-link">Supreeth</a>
+              </div>
+            </div>
+
+            <div class="project-card" data-category="ai-ml full-stack">
+              <div class="project-header">
+                <h3 class="project-title">VayuDrishti</h3>
+                <div class="project-links">
+                  <a href="https://vayu-drishti-one.vercel.app" target="_blank" class="icon-link" title="Live Demo">
+                    <i class="fas fa-external-link-alt"></i>
+                  </a>
+                  <a href="https://github.com/toxicbishop/VayuDrishti" target="_blank" class="icon-link" title="GitHub">
+                    <i class="fab fa-github"></i>
+                  </a>
+                </div>
+              </div>
+              <p class="project-desc">Satellite-derived Surface AQI estimation and TROPOMI HCHO hotspot detection &amp; attribution over India using INSAT-3D, Sentinel-5P, ERA5, and ML. Built for ISRO Bharatiya Antariksh Hackathon 2026.</p>
+              <div class="tech-tags">
+                <span class="tag">Next.js</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">Python</span>
+                <span class="tag">deck.gl</span>
+                <span class="tag">Earth Engine</span>
+                <span class="tag">Machine Learning</span>
+              </div>
+            </div>
+
+            <div class="project-card" data-category="ai-ml">
+              <div class="project-header">
+                <h3 class="project-title">Brain Tumor Prediction ML</h3>
+                <div class="project-links">
+                  <a href="https://brain-tumor-prediction-ml.streamlit.app" target="_blank" class="icon-link" title="Live Demo">
+                    <i class="fas fa-external-link-alt"></i>
+                  </a>
+                  <a href="https://github.com/toxicbishop/Brain-Tumor-Prediction-ML" target="_blank" class="icon-link" title="GitHub">
+                    <i class="fab fa-github"></i>
+                  </a>
+                </div>
+              </div>
+              <p class="project-desc">Brain Tumor MRI classification platform powered by Ensemble CNNs with Grad-CAM heatmaps, multi-class ROC evaluation, and historical scan comparisons using Gemini 1.5 Flash.</p>
+              <div class="tech-tags">
+                <span class="tag">Python</span>
+                <span class="tag">TensorFlow</span>
+                <span class="tag">Keras</span>
+                <span class="tag">Deep Learning</span>
+                <span class="tag">Grad-CAM</span>
+                <span class="tag">Gemini AI</span>
+              </div>
+            </div>
+
+            <div class="project-card" data-category="full-stack">
+              <div class="project-header">
+                <h3 class="project-title">CodeClash Leaderboard</h3>
+                <div class="project-links">
+                  <a href="https://code-clash-leaderboard.vercel.app" target="_blank" class="icon-link" title="Live Demo">
+                    <i class="fas fa-external-link-alt"></i>
+                  </a>
+                  <a href="https://github.com/toxicbishop/CodeClash-LeaderBoard" target="_blank" class="icon-link" title="GitHub">
+                    <i class="fab fa-github"></i>
+                  </a>
+                </div>
+              </div>
+              <p class="project-desc">A centralized platform for managing multi-lab coding competitions, featuring live HackerRank API leaderboard syncing, automated data validation, unified ranking, and Top K participant selection.</p>
+              <div class="tech-tags">
+                <span class="tag">Next.js</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">Supabase</span>
+                <span class="tag">Tailwind CSS</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">HackerRank API</span>
+              </div>
+              <div class="project-collaborators">
+                <span class="collab-label">Collaborators:</span>
+                <a href="https://github.com/Mohammed0572" target="_blank" class="collab-link">Syed</a>
+                <a href="https://github.com/Rithika-git-netizen" target="_blank" class="collab-link">Rithika</a>
+                <a href="https://github.com/apekshshekar" target="_blank" class="collab-link">Apeksh</a>
               </div>
             </div>
 
@@ -1489,9 +1571,17 @@
             </div>
             <div class="footer-bottom-compact">
               <span>© 2026 Pranav Arun</span>
-              <a href="terminal.html" class="footer-terminal-link-compact">
-                <i class="fas fa-terminal"></i> Terminal
-              </a>
+              <div class="footer-actions-compact">
+                <a
+                  href="assets/Pranav-Arun-Resume.pdf"
+                  download="Pranav-Arun-Resume.pdf"
+                  class="footer-terminal-link-compact footer-resume-link-compact">
+                  <i class="fas fa-file-arrow-down"></i> Resume
+                </a>
+                <a href="terminal.html" class="footer-terminal-link-compact">
+                  <i class="fas fa-terminal"></i> Terminal
+                </a>
+              </div>
             </div>
           </div>
         </footer>
@@ -2287,6 +2377,24 @@
       window.addEventListener("scroll", updateProgressBar);
       window.addEventListener("resize", updateProgressBar);
       updateProgressBar();
+
+      // Project category filters
+      const filterButtons = document.querySelectorAll(".filter-btn");
+      const projectCards = document.querySelectorAll("#projects .project-card");
+
+      filterButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const filter = btn.getAttribute("data-filter");
+          filterButtons.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+
+          projectCards.forEach((card) => {
+            const categories = (card.getAttribute("data-category") || "").split(/\s+/);
+            const show = filter === "all" || categories.includes(filter);
+            card.classList.toggle("filter-hidden", !show);
+          });
+        });
+      });
     </script>
   </body>
 </html>

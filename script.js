@@ -216,6 +216,8 @@ class TerminalResume {
       "stop-matrix",
       "weather",
       "pdf",
+      "resume",
+      "download",
     ];
 
     // Find matching commands
@@ -490,7 +492,9 @@ class TerminalResume {
         this.initGame();
         break;
       case "pdf":
-        this.generatePDF();
+      case "resume":
+      case "download":
+        this.downloadResume(outputElement);
         break;
       case "linkedin-cover":
         this.generateLinkedInCover(outputElement);
@@ -611,6 +615,12 @@ class TerminalResume {
       this.wrapWithColor("• pdf", "#98fb98") +
       "       " +
       this.wrapWithColor("Download resume as PDF\n", "#ffffff") +
+      this.wrapWithColor("• resume", "#98fb98") +
+      "    " +
+      this.wrapWithColor("Download resume PDF (alias: download)\n", "#ffffff") +
+      this.wrapWithColor("• download", "#98fb98") +
+      "  " +
+      this.wrapWithColor("Download resume PDF\n", "#ffffff") +
       this.wrapWithColor("• linkedin-cover", "#98fb98") +
       " " +
       this.wrapWithColor("Generate LinkedIn cover image\n", "#ffffff");
@@ -1204,6 +1214,33 @@ ${this.wrapWithColor("⚡ Repo:", "#ff8c00")} ${this.wrapWithColor(
         demo: "",
         repo: "https://github.com/toxicbishop/Crypt-Vault",
       },
+      {
+        title: "VayuDrishti",
+        description:
+          "Satellite-derived Surface AQI estimation and TROPOMI HCHO hotspot detection & attribution over India using INSAT-3D, Sentinel-5P, ERA5, and ML. Built for ISRO Bharatiya Antariksh Hackathon 2026.",
+        image: "",
+        technologies: ["Next.js", "TypeScript", "Python", "deck.gl", "Earth Engine", "Machine Learning"],
+        demo: "https://vayu-drishti-one.vercel.app",
+        repo: "https://github.com/toxicbishop/VayuDrishti",
+      },
+      {
+        title: "Brain Tumor Prediction ML",
+        description:
+          "Brain Tumor MRI classification platform powered by Ensemble CNNs with Grad-CAM heatmaps, multi-class ROC evaluation, and historical scan comparisons using Gemini 1.5 Flash.",
+        image: "",
+        technologies: ["Python", "TensorFlow", "Keras", "Deep Learning", "Grad-CAM", "Gemini AI"],
+        demo: "https://brain-tumor-prediction-ml.streamlit.app",
+        repo: "https://github.com/toxicbishop/Brain-Tumor-Prediction-ML",
+      },
+      {
+        title: "CodeClash Leaderboard",
+        description:
+          "A centralized platform for managing multi-lab coding competitions, featuring live HackerRank API leaderboard syncing, automated data validation, unified ranking, and Top K participant selection.",
+        image: "",
+        technologies: ["Next.js", "TypeScript", "Supabase", "Tailwind CSS", "PostgreSQL", "HackerRank API"],
+        demo: "https://code-clash-leaderboard.vercel.app",
+        repo: "https://github.com/toxicbishop/CodeClash-LeaderBoard",
+      },
     ];
   }
 
@@ -1233,6 +1270,11 @@ ${this.wrapWithColor("⚡ Repo:", "#ff8c00")} ${this.wrapWithColor(
       resume: {
         type: "directory",
         contents: {
+          "resume.pdf": {
+            type: "file",
+            content:
+              "PDF Resume: assets/Pranav-Arun-Resume.pdf\nRun 'resume' or 'download' to save a copy.",
+          },
           "about.txt": {
             type: "file",
             content:
@@ -1310,6 +1352,21 @@ ${this.wrapWithColor("⚡ Repo:", "#ff8c00")} ${this.wrapWithColor(
                 type: "file",
                 content:
                   "# Crypt-Vault\nSecure file encryption tool with AES-256 and blockchain audit trail.\nRepo: https://github.com/toxicbishop/Crypt-Vault",
+              },
+              "vayudrishti.md": {
+                type: "file",
+                content:
+                  "# VayuDrishti\nSatellite-derived Surface AQI estimation & TROPOMI HCHO hotspot detection over India (ISRO BAH-2026).\nRepo: https://github.com/toxicbishop/VayuDrishti\nDemo: https://vayu-drishti-one.vercel.app",
+              },
+              "brain-tumor-prediction-ml.md": {
+                type: "file",
+                content:
+                  "# Brain Tumor Prediction ML\nBrain Tumor MRI classification with Ensemble CNNs, Grad-CAM heatmaps, and Gemini 1.5 Flash.\nRepo: https://github.com/toxicbishop/Brain-Tumor-Prediction-ML\nDemo: https://brain-tumor-prediction-ml.streamlit.app",
+              },
+              "codeclash-leaderboard.md": {
+                type: "file",
+                content:
+                  "# CodeClash Leaderboard\nCentralized platform for multi-lab coding competitions with live HackerRank API syncing.\nRepo: https://github.com/toxicbishop/CodeClash-LeaderBoard\nDemo: https://code-clash-leaderboard.vercel.app",
               },
             },
           },
@@ -1420,20 +1477,32 @@ ${this.wrapWithColor("⚡ Repo:", "#ff8c00")} ${this.wrapWithColor(
     return current;
   }
 
-  // PDF Generation
+  // Resume PDF Download
+  downloadResume(outputElement) {
+    const target =
+      outputElement ||
+      this.terminals[this.activeTerminal].input
+        .closest(".terminal-content")
+        .querySelector("[id^='output']");
+    const resumePath = "assets/Pranav-Arun-Resume.pdf";
+    const link = document.createElement("a");
+    link.href = resumePath;
+    link.download = "Pranav-Arun-Resume.pdf";
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+
+    this.printToOutput(
+      target,
+      `Downloading Pranav-Arun-Resume.pdf...\nIf the download didn't start automatically, click here: <a href="${resumePath}" download="Pranav-Arun-Resume.pdf" style="color: #87cefa; text-decoration: underline;">assets/Pranav-Arun-Resume.pdf</a>`,
+      "success",
+      true,
+    );
+  }
+
+  // Backward-compatible alias
   async generatePDF() {
-    const outputElement = this.terminals[this.activeTerminal].input
-      .closest(".terminal-content")
-      .querySelector("[id^='output']");
-    this.printToOutput(outputElement, "Generating PDF resume...", "info");
-    // Placeholder for actual PDF generation
-    setTimeout(() => {
-      this.printToOutput(
-        outputElement,
-        "PDF generation is not yet implemented.",
-        "error",
-      );
-    }, 1000);
+    this.downloadResume();
   }
 
   // Mini-game - Snake game with p5.js

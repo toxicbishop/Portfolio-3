@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>404 — Page Not Found | Pranav Arun</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="icon" type="image/svg+xml" href="/Portfolio-3/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Space+Mono:wght@400;700&family=Caveat:wght@700&display=swap"
+      rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <style>
+      :root {
+        --bg: #ffffff;
+        --card-bg: #ffffff;
+        --text: #000000;
+        --border: #000000;
+        --yellow: #ffd93d;
+        --cyan: #66d9ef;
+        --pink: #ff6b9d;
+        --green: #a8e6cf;
+      }
+
+      body[data-theme="dark"] {
+        --bg: #0a0a0a;
+        --card-bg: #1a1a1a;
+        --text: #ffffff;
+        --border: #a8e6cf;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem;
+        background-color: var(--bg);
+        background-image:
+          linear-gradient(to right, rgba(0, 0, 0, 0.06) 1px, transparent 1px),
+          linear-gradient(to bottom, rgba(0, 0, 0, 0.06) 1px, transparent 1px);
+        background-size: 32px 32px;
+        color: var(--text);
+        font-family: "Space Grotesk", sans-serif;
+        position: relative;
+        overflow-x: hidden;
+      }
+
+      body[data-theme="dark"] {
+        background-image:
+          linear-gradient(to right, rgba(168, 230, 207, 0.08) 1px, transparent 1px),
+          linear-gradient(to bottom, rgba(168, 230, 207, 0.08) 1px, transparent 1px);
+      }
+
+      .deco {
+        position: fixed;
+        border: 4px solid var(--border);
+        box-shadow: 6px 6px 0 var(--border);
+        pointer-events: none;
+        z-index: 0;
+      }
+
+      .deco-1 {
+        width: 72px;
+        height: 72px;
+        background: var(--cyan);
+        top: 10%;
+        left: 8%;
+        transform: rotate(-12deg);
+      }
+
+      .deco-2 {
+        width: 56px;
+        height: 56px;
+        background: var(--pink);
+        border-radius: 50%;
+        bottom: 12%;
+        right: 9%;
+      }
+
+      .deco-3 {
+        width: 90px;
+        height: 32px;
+        background: var(--yellow);
+        top: 16%;
+        right: 10%;
+        transform: rotate(9deg);
+      }
+
+      .error-card {
+        position: relative;
+        z-index: 1;
+        width: 100%;
+        max-width: 640px;
+        background: var(--card-bg);
+        border: 4px solid var(--border);
+        border-radius: 8px;
+        box-shadow: 10px 10px 0 var(--border);
+        padding: 2.75rem 2.25rem;
+        text-align: center;
+      }
+
+      .tape {
+        position: absolute;
+        top: -18px;
+        left: 50%;
+        transform: translateX(-50%) rotate(-2deg);
+        background: var(--yellow);
+        color: #000000;
+        border: 3px solid var(--border);
+        box-shadow: 3px 3px 0 var(--border);
+        padding: 0.2rem 1.2rem;
+        font-family: "Caveat", cursive;
+        font-size: 1.25rem;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+      }
+
+      .code-tiles {
+        display: flex;
+        justify-content: center;
+        gap: 1rem;
+        margin: 0.75rem 0 1.5rem;
+      }
+
+      .tile {
+        width: 88px;
+        height: 96px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 3.75rem;
+        font-weight: 700;
+        color: #000000;
+        border: 4px solid var(--border);
+        border-radius: 6px;
+        box-shadow: 6px 6px 0 var(--border);
+      }
+
+      .tile-1 {
+        background: var(--cyan);
+        transform: rotate(-4deg);
+      }
+
+      .tile-2 {
+        background: var(--pink);
+        transform: rotate(3deg);
+      }
+
+      .tile-3 {
+        background: var(--green);
+        transform: rotate(-2deg);
+      }
+
+      h1 {
+        font-size: clamp(1.5rem, 4vw, 2.1rem);
+        font-weight: 700;
+        margin-bottom: 0.75rem;
+      }
+
+      .subtitle {
+        font-family: "Space Mono", monospace;
+        font-size: 0.95rem;
+        line-height: 1.6;
+        margin-bottom: 1.5rem;
+        opacity: 0.9;
+      }
+
+      .path-box {
+        display: inline-block;
+        max-width: 100%;
+        padding: 0.55rem 1rem;
+        margin-bottom: 2rem;
+        background: var(--yellow);
+        color: #000000;
+        border: 3px solid var(--border);
+        border-radius: 4px;
+        box-shadow: 3px 3px 0 var(--border);
+        font-family: "Space Mono", monospace;
+        font-size: 0.85rem;
+        font-weight: 700;
+        word-break: break-all;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.55rem;
+        padding: 0.85rem 1.5rem;
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 700;
+        font-size: 1rem;
+        text-decoration: none;
+        color: #000000;
+        border: 3px solid var(--border);
+        border-radius: 6px;
+        box-shadow: 4px 4px 0 var(--border);
+        transition: transform 0.15s ease, box-shadow 0.15s ease;
+      }
+
+      .btn:hover {
+        transform: translate(4px, 4px);
+        box-shadow: 0 0 0 var(--border);
+      }
+
+      .btn-home {
+        background: var(--cyan);
+      }
+
+      .btn-terminal {
+        background: var(--pink);
+      }
+
+      .btn-resume {
+        background: var(--yellow);
+      }
+
+      .note {
+        margin-top: 1.75rem;
+        font-family: "Caveat", cursive;
+        font-size: 1.35rem;
+      }
+
+      .theme-btn {
+        position: fixed;
+        top: 1.25rem;
+        right: 1.25rem;
+        z-index: 2;
+        width: 44px;
+        height: 44px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--yellow);
+        color: #000000;
+        border: 3px solid var(--border);
+        border-radius: 6px;
+        box-shadow: 3px 3px 0 var(--border);
+        cursor: pointer;
+        font-size: 1.1rem;
+      }
+
+      .theme-btn:hover {
+        transform: translate(2px, 2px);
+        box-shadow: 1px 1px 0 var(--border);
+      }
+
+      @media (max-width: 520px) {
+        .error-card {
+          padding: 2.25rem 1.25rem;
+          box-shadow: 6px 6px 0 var(--border);
+        }
+
+        .tile {
+          width: 68px;
+          height: 76px;
+          font-size: 2.9rem;
+        }
+
+        .deco {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="deco deco-1" aria-hidden="true"></div>
+    <div class="deco deco-2" aria-hidden="true"></div>
+    <div class="deco deco-3" aria-hidden="true"></div>
+
+    <button class="theme-btn" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">
+      <i class="fas fa-moon" id="themeIcon"></i>
+    </button>
+
+    <main class="error-card">
+      <div class="tape">oops! torn page</div>
+
+      <div class="code-tiles" aria-label="404">
+        <span class="tile tile-1">4</span>
+        <span class="tile tile-2">0</span>
+        <span class="tile tile-3">4</span>
+      </div>
+
+      <h1>This page wandered off the map.</h1>
+      <p class="subtitle">
+        Couldn't find anything at this URL. Either the link moved or you took a wrong turn into the void.
+      </p>
+
+      <div class="path-box" id="missingPath">/Portfolio-3/...</div>
+
+      <div class="actions">
+        <a href="/Portfolio-3/" class="btn btn-home">
+          <i class="fas fa-house"></i> Back Home
+        </a>
+        <a href="/Portfolio-3/terminal.html" class="btn btn-terminal">
+          <i class="fas fa-terminal"></i> Terminal Mode
+        </a>
+        <a
+          href="/Portfolio-3/assets/Pranav-Arun-Resume.pdf"
+          download="Pranav-Arun-Resume.pdf"
+          class="btn btn-resume">
+          <i class="fas fa-file-arrow-down"></i> Resume
+        </a>
+      </div>
+
+      <p class="note">maybe try <code>help</code> in the terminal?</p>
+    </main>
+
+    <script>
+      const body = document.body;
+      const toggle = document.getElementById("themeToggle");
+      const icon = document.getElementById("themeIcon");
+      const missingPath = document.getElementById("missingPath");
+
+      missingPath.textContent = "GET " + window.location.pathname;
+
+      function applyTheme(theme) {
+        body.setAttribute("data-theme", theme);
+        icon.className = theme === "dark" ? "fas fa-sun" : "fas fa-moon";
+      }
+
+      applyTheme(localStorage.getItem("theme") || "light");
+
+      toggle.addEventListener("click", () => {
+        const next = body.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        localStorage.setItem("theme", next);
+        applyTheme(next);
+      });
+    </script>
+  </body>
+</html>
