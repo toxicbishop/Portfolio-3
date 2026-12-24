@@ -1,0 +1,66 @@
+# Pranav Arun
+
+> Full-stack developer and Computer Science & Business Systems student based in Bengaluru, Karnataka, India. Builds distributed systems, data pipelines, full-stack web apps, AI/ML tools, and cloud applications.
+
+- Website: https://pranavarun.me/
+- Terminal Resume: https://pranavarun.me/terminal.html
+- Resume PDF: https://pranavarun.me/assets/Pranav-Arun-Resume.pdf
+- Email: pranavarun19@gmail.com
+- GitHub: https://github.com/toxicbishop
+- GitLab: https://gitlab.com/toxicbishop
+- LinkedIn: https://www.linkedin.com/in/pranav-arun
+- X (Twitter): https://x.com/Pranav63076884
+- Instagram: https://www.instagram.com/toxicbishop_
+- Discord: https://discordapp.com/users/701732138269016064
+
+## Education
+
+- **K. S. School of Engineering & Management (KSSEM)**, Bengaluru, Karnataka — B.E. in Computer Science & Business Systems (Expected 2027)
+
+## Experience
+
+- **Cognifyz Technologies (Remote)** — Machine Learning, Software Development & Android Development Intern (March 2026 – May 2026)
+  - Completed hands-on projects across Machine Learning, Android Development, and Software Engineering.
+  - Applied debugging, testing, version control, collaborative workflows, SDLC, and Agile practices.
+
+## Skills
+
+- **Full-Stack & Web:** React, Next.js, TypeScript, JavaScript, Node.js, HTML, CSS, Tailwind CSS, Prisma, Supabase, PostgreSQL, MongoDB, Firebase
+- **AI & ML:** Python, PyTorch, TensorFlow, Keras, Chroma DB, RAG, Grad-CAM, Gemini AI, Machine Learning, Deep Learning
+- **Systems & Mobile:** C, C++, x64 Assembly, Java, Swing, MySQL, JDBC, Flutter, Dart, Docker, Distributed Systems, Cloud Computing
+
+## Projects
+
+- [DSA Study Hub](https://github.com/toxicbishop/DSA-Study-Hub): Interactive platform to master Data Structures & Algorithms with browser-based algorithm simulations, a C source code viewer, and playgrounds. (Next.js, TypeScript, Tailwind CSS, Node.js, MongoDB) — [Live Demo](https://dsa-study-hub.vercel.app/)
+- [nanoGPT](https://github.com/toxicbishop/nanoGPT): CPU-friendly character-level GPT from scratch in PyTorch with RoPE, RMSNorm, GQA, and a modular RAG pipeline using Chroma DB. (PyTorch, Python, Chroma DB)
+- [Vital Health App](https://github.com/toxicbishop/VITAL-Health-App-Flutter): Cross-platform health tracker for monitoring daily vitals with offline-first persistence and cloud sync. (Flutter, Dart, Google Apps Script)
+- [Multimodal Blockchain Based Voting System](https://github.com/Mohammed0572/Multimodel-Voting-System): Tamper-proof election platform integrating biometric facial recognition with decentralized Ethereum ledgers. (Ethereum, Blockchain, Biometrics)
+- [Cost of living in Bengaluru](https://github.com/Mohammed0572/bengaluru-cost-explorer): Data-driven web app exploring Bengaluru's cost of living trends with a React dashboard, Node.js API, neighborhood filters, and lifestyle calculators. (React, Node.js, Data Analysis) — [Live Demo](https://mohammed0572.github.io/bengaluru-cost-explorer/)
+- [Trade Lab](https://github.com/toxicbishop/TradeLab): Real-time virtual stock market simulator and analysis platform for students built at Electrohack 3.0. (Next.js, Prisma, Firebase, Gemini AI, TypeScript)
+- [Neotic](https://github.com/memer0/Neotic): AI reasoning platform visualizing Chain-of-Thought (CoT) analytical steps as a dynamic Directed Acyclic Graph (DAG), built during HIRE-4-THON 2026. (Next.js, AI Reasoning, DAG Visualization)
+- [Student Marks Management](https://github.com/toxicbishop/Student-Marks-Management): Java Swing desktop app for managing student academic data with a normalized MySQL schema. (Java, Python, Swing, MySQL, JDBC)
+- [Crypt-Vault](https://github.com/toxicbishop/Crypt-Vault): Zero-dependency AES-256 file encryption tool with a blockchain-backed audit trail and P2P multi-user support. (C, C++, x64 Assembly)
+- [VayuDrishti](https://github.com/toxicbishop/VayuDrishti): Satellite-derived Surface AQI estimation and TROPOMI HCHO hotspot detection & attribution over India using INSAT-3D, Sentinel-5P, ERA5, and ML, built for ISRO Bharatiya Antariksh Hackathon 2026. (Next.js, TypeScript, Python, deck.gl, Earth Engine, ML) — [Live Demo](https://vayu-drishti-one.vercel.app)
+- [Brain Tumor Prediction ML](https://github.com/toxicbishop/Brain-Tumor-Prediction-ML): Brain Tumor MRI classification platform with Ensemble CNNs, Grad-CAM heatmaps, multi-class ROC evaluation, and historical scan comparisons using Gemini 1.5 Flash. (Python, TensorFlow, Keras, Grad-CAM, Gemini AI) — [Live Demo](https://brain-tumor-prediction-ml.streamlit.app)
+- [CodeClash Leaderboard](https://github.com/toxicbishop/CodeClash-LeaderBoard): Centralized platform for multi-lab coding competitions featuring live HackerRank API leaderboard syncing, automated validation, unified ranking, and Top K selection. (Next.js, TypeScript, Supabase, Tailwind CSS, PostgreSQL) — [Live Demo](https://code-clash-leaderboard.vercel.app)
+
+## Hackathons & Competitions
+
+- **Electrohack 3.0 National Level Hackathon** (March 14, 2026, KSIT, Bengaluru) — Built [Trade Lab](https://github.com/toxicbishop/TradeLab)
+- **HIRE-4-THON (2026) 24-Hour National Level Hackathon** (March 26–27, 2026, KSSEM, Bengaluru) — Built [Neotic](https://github.com/memer0/Neotic)
+- **ISRO Bharatiya Antariksh Hackathon 2026** (NRSC, Hyderabad, Telangana) — Built [VayuDrishti](https://github.com/toxicbishop/VayuDrishti)
+
+## Certifications
+
+- AWS Certified AI Practitioner — Amazon Web Services
+- AWS Certified Cloud Practitioner — Amazon Web Services
+- AWS Educate – Getting Started with Networking — Amazon Web Services
+- AWS Educate – Serverless Computing — Amazon Web Services
+- [DeepLearning.AI / Anthropic](https://verify.skilljar.com/c/u7dtqufwzb5h) — Retrieval-Augmented Generation (RAG), Agentic Workflows, Model Evaluation, Generative AI Development, Multimodal AI, AI Workflow Automation with Claude API
+
+## Pages
+
+- [Portfolio Home](https://pranavarun.me/): Main neo-brutalist portfolio with about, skills, projects, hackathons, certifications, and contact links
+- [Interactive Terminal Resume](https://pranavarun.me/terminal.html): Browser-based terminal resume with themes, split panes, virtual filesystem, and commands
+- [Resume PDF](https://pranavarun.me/assets/Pranav-Arun-Resume.pdf): Downloadable PDF resume
+- [Sitemap](https://pranavarun.me/sitemap.xml): XML sitemap with image metadata
