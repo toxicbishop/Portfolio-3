@@ -3946,3 +3946,89 @@ body[data-theme="dark"] .footer-terminal-link-compact {
     padding: 0.45rem 0.8rem;
   }
 }
+
+/* DevTools Easter Egg Hover Tooltip */
+.devtools-hint-trigger {
+  position: relative;
+  display: inline-block;
+  cursor: default;
+}
+
+.devtools-hint-trigger:focus-visible {
+  outline: 3px dashed var(--border);
+  outline-offset: 4px;
+}
+
+.devtools-hint-trigger::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: calc(100% + 14px);
+  left: 50%;
+  transform: translateX(-50%) translateY(6px);
+  width: max-content;
+  max-width: min(320px, calc(100vw - 3rem));
+  padding: 0.55rem 0.9rem;
+  background: #111111;
+  color: #ffffff;
+  border: 3px solid var(--border);
+  box-shadow: 4px 4px 0 var(--border);
+  font-family: "Space Mono", monospace;
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: center;
+  white-space: normal;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  z-index: 50;
+  transition:
+    opacity 0.18s ease 0ms,
+    transform 0.18s ease 0ms,
+    visibility 0s linear 0.18s;
+}
+
+.devtools-hint-trigger::before {
+  content: "";
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%) translateY(6px);
+  border-width: 7px 7px 0 7px;
+  border-style: solid;
+  border-color: var(--border) transparent transparent transparent;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  z-index: 51;
+  transition:
+    opacity 0.18s ease 0ms,
+    transform 0.18s ease 0ms,
+    visibility 0s linear 0.18s;
+}
+
+.devtools-hint-trigger:hover::after,
+.devtools-hint-trigger:hover::before,
+.devtools-hint-trigger:focus-visible::after,
+.devtools-hint-trigger:focus-visible::before {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
+  transition:
+    opacity 0.18s ease 300ms,
+    transform 0.18s ease 300ms,
+    visibility 0s linear 300ms;
+}
+
+body[data-theme="dark"] .devtools-hint-trigger::after {
+  background: #ffffff;
+  color: #000000;
+}
+
+@media (max-width: 600px) {
+  .devtools-hint-trigger::after {
+    font-size: 0.72rem;
+    padding: 0.45rem 0.7rem;
+    max-width: calc(100vw - 4rem);
+  }
+}
