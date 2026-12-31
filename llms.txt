@@ -42,7 +42,7 @@
 - [Crypt-Vault](https://github.com/toxicbishop/Crypt-Vault): Zero-dependency AES-256 file encryption tool with a blockchain-backed audit trail and P2P multi-user support. (C, C++, x64 Assembly)
 - [VayuDrishti](https://github.com/toxicbishop/VayuDrishti): Satellite-derived Surface AQI estimation and TROPOMI HCHO hotspot detection & attribution over India using INSAT-3D, Sentinel-5P, ERA5, and ML, built for ISRO Bharatiya Antariksh Hackathon 2026. (Next.js, TypeScript, Python, deck.gl, Earth Engine, ML) — [Live Demo](https://vayu-drishti-one.vercel.app)
 - [Brain Tumor Prediction ML](https://github.com/toxicbishop/Brain-Tumor-Prediction-ML): Brain Tumor MRI classification platform with Ensemble CNNs, Grad-CAM heatmaps, multi-class ROC evaluation, and historical scan comparisons using Gemini 1.5 Flash. (Python, TensorFlow, Keras, Grad-CAM, Gemini AI) — [Live Demo](https://brain-tumor-prediction-ml.streamlit.app)
-- [CodeClash Leaderboard](https://github.com/toxicbishop/CodeClash-LeaderBoard): Centralized platform for multi-lab coding competitions featuring live HackerRank API leaderboard syncing, automated validation, unified ranking, and Top K selection. (Next.js, TypeScript, Supabase, Tailwind CSS, PostgreSQL) — [Live Demo](https://code-clash-leaderboard.vercel.app)
+- [CodeClash Leaderboard](https://github.com/toxicbishop/CodeClash-LeaderBoard): Centralized platform for multi-lab coding competitions featuring live HackerRank API leaderboard syncing, automated validation, unified ranking, and Top K selection. (Next.js, TypeScript, Supabase, Tailwind CSS, PostgreSQL)
 
 ## Hackathons & Competitions
 

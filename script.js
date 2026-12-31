@@ -1242,7 +1242,7 @@ ${this.wrapWithColor("⚡ Repo:", "#ff8c00")} ${this.wrapWithColor(
           "A centralized platform for managing multi-lab coding competitions, featuring live HackerRank API leaderboard syncing, automated data validation, unified ranking, and Top K participant selection.",
         image: "",
         technologies: ["Next.js", "TypeScript", "Supabase", "Tailwind CSS", "PostgreSQL", "HackerRank API"],
-        demo: "https://code-clash-leaderboard.vercel.app",
+        demo: "",
         repo: "https://github.com/toxicbishop/CodeClash-LeaderBoard",
       },
     ];
@@ -1370,7 +1370,7 @@ ${this.wrapWithColor("⚡ Repo:", "#ff8c00")} ${this.wrapWithColor(
               "codeclash-leaderboard.md": {
                 type: "file",
                 content:
-                  "# CodeClash Leaderboard\nCentralized platform for multi-lab coding competitions with live HackerRank API syncing.\nRepo: https://github.com/toxicbishop/CodeClash-LeaderBoard\nDemo: https://code-clash-leaderboard.vercel.app",
+                  "# CodeClash Leaderboard\nCentralized platform for multi-lab coding competitions with live HackerRank API syncing.\nRepo: https://github.com/toxicbishop/CodeClash-LeaderBoard",
               },
             },
           },
