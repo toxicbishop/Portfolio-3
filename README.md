@@ -1,113 +1,138 @@
-# Portfolio-3
+# Pranav Arun — Personal Portfolio
 
-A neo-brutalist personal portfolio built with vanilla HTML, CSS, and JavaScript. No frameworks, no build tools, no dependencies - just raw code with bold design choices.
+[![Deploy](https://github.com/toxicbishop/Portfolio-3/actions/workflows/pages.yml/badge.svg?branch=master)](https://github.com/toxicbishop/Portfolio-3/actions/workflows/pages.yml)
+[![Live Site](https://img.shields.io/badge/Live-pranavarun.me-ffd93d?logo=googlechrome&logoColor=black)](https://pranavarun.me/)
+[![Terminal](https://img.shields.io/badge/Terminal-terminal.html-66d9ef?logo=gnubash&logoColor=black)](https://pranavarun.me/terminal.html)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?logo=leaflet&logoColor=white)
+![p5.js](https://img.shields.io/badge/p5.js-ED225D?logo=p5dotjs&logoColor=white)
+[![GitHub Pages](https://img.shields.io/badge/Hosted_on-GitHub_Pages-222222?logo=githubpages&logoColor=white)](https://pranavarun.me/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-This is a personal fun project, not a production template. The code prioritizes creativity and experimentation over best practices. It's a playground for trying out ideas, animations, and interactions - not a reference architecture.
+A **neo-brutalist personal portfolio** and interactive terminal experience built with vanilla HTML, CSS, and JavaScript. No frameworks, no build step, deployed with custom domain and HTTPS.
 
-**Live Site:** [pranavarun.me](https://pranavarun.me/) | **Terminal Mode:** [terminal.html](https://pranavarun.me/terminal.html)
+![Pranav Arun Portfolio Preview](image/og-portfolio.png)
 
-## What is Neo-Brutalism?
+---
 
-Neo-brutalism (also called neo-brutalist web design) is a UI style inspired by brutalist architecture - raw, bold, and unapologetically loud. It rejects the polished, rounded, drop-shadowed sameness of modern web design and replaces it with:
+## Overview
 
-- **Thick black borders** - every element has a hard, visible edge
-- **Flat, offset box shadows** - no soft gradients or blurs, just solid color blocks shifted by a few pixels (`box-shadow: 8px 8px 0 #000`)
-- **High-contrast color palettes** - bright yellows, pinks, cyans, and greens on white/dark backgrounds
-- **Visible structure** - the "bones" of the layout are intentionally exposed, not hidden behind smooth transitions
-- **Playful imperfection** - torn paper edges, tape stickers, hand-drawn vibes mixed with geometric precision
+This repository powers [pranavarun.me](https://pranavarun.me/) — a fast, zero-build static portfolio designed with a bold **neo-brutalist** aesthetic (thick borders, hard offset shadows, high-contrast color tokens, and tactile motion). It pairs a visual portfolio homepage with an interactive [terminal mode](https://pranavarun.me/terminal.html), custom `404` page, and complete SEO / AI-crawler metadata.
 
-This site leans into a **hand-crafted, scrapbook-like** take on neo-brutalism: paper tear dividers, a falling SVG terminal icon, highlight markers that animate on scroll, and a treasure map hidden behind a book-flip animation.
+## Key Features
 
-## Design Decisions
-
-### Color System
-
-The palette uses CSS custom properties for light/dark theming:
-
-| Color  | Variable   | Usage                        |
-| ------ | ---------- | ---------------------------- |
-| Yellow | `--yellow` | Primary accent, CTAs, loader |
-| Cyan   | `--cyan`   | Code elements, highlights    |
-| Pink   | `--pink`   | Secondary accent, highlights |
-| Green  | `--green`  | Success states, highlights   |
-| Black  | `--border` | Borders, shadows, text       |
-
-### Typography
-
-- **Space Grotesk** - headings and body text (geometric sans-serif that fits the brutalist aesthetic)
-- **Space Mono** - code snippets and terminal elements
-- **Caveat** - handwritten annotations (the "human touch" element)
-
-### Key Design Elements
-
-**Paper Tear Effect** - Sections are separated by SVG-drawn torn paper edges that close on scroll with a parallax effect, finished by a tape sticker that "seals" the tear back together.
-
-**Book Flip Timeline** - The journey section starts as a closed treasure map that flips open like a book page to reveal the career timeline underneath.
-
-**Scroll-Driven Highlights** - Text highlights animate in from left/right as you scroll, mimicking a highlighter pen being drawn across the page.
-
-**Interactive Map** - Leaflet.js with Stamen watercolor tiles, styled with a grid overlay and pirate illustration. Clicking timeline entries flies to the corresponding map marker.
-
-**Matrix Typing Effect** - The hero greeting scrambles through random characters before resolving to the final text.
-
-**Falling Decorative Icons** - SVG icons around the hero photo drop with gravity when you start scrolling.
+- **Filterable Project Showcase** — 12 featured projects with instant client-side category filtering (`All`, `Full-Stack`, `AI / ML`, `Systems`, `Mobile`).
+- **Interactive Career Journey** — Book-flip timeline integrated with an interactive **Leaflet.js** map for location navigation.
+- **Scroll-Driven Visual Polish** — SVG paper-tear section dividers, highlighter animations, matrix-style greeting scramble, and gravity-driven hero icons.
+- **Light & Dark Theme Support** — Persistent theme preference via `localStorage`, shared consistently across `index.html` and `404.html`.
+- **Optimized Media** — Lightweight looping `WebM` (VP9 alpha) and `MP4` (H.264) videos replacing the original 2.1 MB animated coffee GIF.
+- **Custom 404 Page** — Branded neo-brutalist error page served at root paths on GitHub Pages.
+- **DevTools Easter Egg** — Hidden browser console interaction powered by [easter-egg.js](easter-egg.js).
+- **SEO & AI Discovery** — Open Graph and Twitter Cards (`1200×630` previews), canonical URLs, JSON-LD `Person` schema, `robots.txt`, image-extended `sitemap.xml`, and [`llms.txt`](llms.txt).
 
 ## Terminal Mode
 
-Visit [terminal.html](terminal.html) for an interactive terminal-style resume.
+Explore an interactive command-line version of the portfolio at [pranavarun.me/terminal.html](https://pranavarun.me/terminal.html).
 
-Features:
+![Interactive Terminal Preview](image/og-terminal.png)
 
-- Type `help` to see available commands
-- Multiple color themes (Default, Dracula, Solarized, Nord)
-- Split terminal panes (horizontal/vertical)
-- Built-in Snake game (via p5.js)
-- Command history with arrow keys
+- Built-in commands (`help`, `about`, `skills`, `projects`, `hackathons`, `experience`, `education`, `certifications`, `contact`, `matrix`, `weather`, `game`)
+- Multiple color themes (**Default**, **Dracula**, **Solarized**, **Nord**)
+- Horizontal and vertical split panes (`Ctrl+Shift+H` / `Ctrl+Shift+V`)
+- Command history (`↑` / `↓`), tab autocompletion, and a virtual filesystem
+- Built-in Snake mini-game powered by **p5.js**
 
 ## Screenshots
 
-| Landing Page                                       | About Me                                   | Projects                                    |
-| -------------------------------------------------- | ------------------------------------------ | ------------------------------------------- |
-| ![Landing Page](image/screenshots/landingpage.png) | ![About Me](image/screenshots/aboutme.png) | ![Projects](image/screenshots/projects.png) |
+| About Section | Contact & Footer |
+| :---: | :---: |
+| ![About Section](image/screenshots/aboutme.png) | ![Contact and Footer](image/screenshots/projects.png) |
+
+## Design System
+
+### Color Tokens
+
+| Role | Variable | Value | Usage |
+| :--- | :--- | :--- | :--- |
+| Primary Accent | `--yellow` | `#ffd93d` | CTAs, loader, active filters |
+| Code / Secondary | `--cyan` | `#66d9ef` | Terminal links, highlights |
+| Accent Pink | `--pink` | `#ff6b9d` | Secondary highlights, hover states |
+| Mint Accent | `--accent` | `#a8e6cf` | Tags, dark-mode borders |
+| Structural Border | `--border` | `#000000` | Thick borders & offset shadows (`#a8e6cf` in dark mode) |
+
+### Typography
+
+- **Space Grotesk** — Headings and primary body copy
+- **Space Mono** — Metadata, filters, tags, and code accents
+- **Caveat** — Handwritten annotations and tape labels
+- **Fira Code** — Terminal interface
 
 ## Project Structure
 
-```
+```text
 .
-├── index.html          # Main portfolio (neo-brutalist)
-├── neo-styles.css      # Styles for index.html
-├── terminal.html       # Terminal-style resume
-├── styles.css          # Styles for terminal.html
-├── script.js           # Terminal logic & commands
-├── favicon.svg         # Site favicon
-├── CNAME               # Custom domain (pranavarun.me)
-├── 404.html            # Custom neo-brutalist 404 page
-├── image/              # Assets (avatar, icons, pirate)
-├── .github/workflows/  # GitHub Pages deployment workflow
-├── .nojekyll           # Disable Jekyll processing on GitHub Pages
-├── robots.txt          # Search engine directives
-├── sitemap.xml         # Sitemap for SEO
-└── LICENSE             # Project license
+├── .github/
+│   └── workflows/
+│       └── pages.yml             # GitHub Actions Pages deployment workflow
+├── image/
+│   ├── og-portfolio.png          # 1200×630 Open Graph preview (home)
+│   ├── og-terminal.png           # 1200×630 Open Graph preview (terminal)
+│   ├── profile-avatar.png        # Hero avatar
+│   ├── arrow.png                 # Decorative arrow graphic
+│   ├── caffe-icon.webm           # Optimized looping video (VP9 alpha)
+│   ├── caffe-icon.mp4            # H.264 video fallback
+│   ├── caffe-icon.gif            # Original animated asset copy
+│   └── screenshots/              # Portfolio section captures
+├── index.html                    # Main neo-brutalist portfolio
+├── neo-styles.css                # Main portfolio styles & theme system
+├── terminal.html                 # Interactive terminal mode
+├── styles.css                    # Terminal mode styles
+├── script.js                     # Terminal engine, commands & virtual FS
+├── easter-egg.js                 # DevTools console easter egg
+├── 404.html                      # Custom neo-brutalist 404 page
+├── favicon.svg                   # Site favicon
+├── CNAME                         # Custom domain (pranavarun.me)
+├── robots.txt                    # Crawler directives
+├── sitemap.xml                   # XML sitemap with image metadata
+├── llms.txt                      # Structured Markdown summary for LLMs
+├── .nojekyll                     # Disables Jekyll processing on GitHub Pages
+└── LICENSE                       # MIT License
 ```
 
 ## Tech Stack
 
-- **HTML/CSS/JS** - no frameworks, no build step
-- **Leaflet.js** - interactive journey map
-- **p5.js** - Snake game in terminal mode
-- **Font Awesome** - icons
-- **Google Fonts** - Space Grotesk, Space Mono, Caveat, Fira Code
+- **Core:** Semantic HTML5, CSS3 (custom properties, responsive grid), vanilla ES6+ JavaScript
+- **Libraries (CDN):** [Leaflet.js](https://leafletjs.com/) (interactive map), [p5.js](https://p5js.org/) (terminal Snake game), [Font Awesome](https://fontawesome.com/), [Google Fonts](https://fonts.google.com/)
+- **Hosting & CI/CD:** GitHub Pages with custom domain (`pranavarun.me`), enforced HTTPS, and automated deployment via GitHub Actions
 
-## Run Locally
+## Local Development
+
+No build step or package manager required. Serve the repository root with any static HTTP server:
 
 ```bash
-# Any static server works
-npx serve .
+# Using Python
+python -m http.server 8000
 
-# or
-python3 -m http.server 8000
+# Or using Node.js
+npx serve .
 ```
+
+Then open `http://localhost:8000` (or `http://localhost:8000/terminal.html`).
+
+## Deployment & Search Indexing
+
+- Pushes to `master` automatically build and deploy to **GitHub Pages** via `.github/workflows/pages.yml`.
+- Custom domain DNS is configured for `pranavarun.me` (with `www.pranavarun.me` redirecting via `301`) and HTTPS is enforced.
+- Verified and indexed in **Google Search Console** and **Bing Webmaster Tools** using [sitemap.xml](sitemap.xml).
 
 ## License
 
-This project is **proprietary**. All rights reserved. You may browse the source code for inspiration, but copying, modifying, or redistributing any part of it without written permission is not allowed. See the [LICENSE](LICENSE) file for details.
+Licensed under the **MIT License** — see [LICENSE](LICENSE) for full details.
+
+---
+
+<div align="center">
+  Built by <a href="https://github.com/toxicbishop">Pranav Arun</a> · <a href="https://pranavarun.me/">pranavarun.me</a> · <a href="https://www.linkedin.com/in/pranav-arun">LinkedIn</a>
+</div>
